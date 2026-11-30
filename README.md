@@ -39,8 +39,7 @@ snapshot of the data. To show new pipeline results, point its data sources at th
 (see [docs/TABLEAU.md](docs/TABLEAU.md)).
 
 ## How it works
-Flow: `data/landing/*.csv` → dbt → churn model → `tableau/data/*.csv` → Tableau. Details in
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md).
+Flow: `data/landing/*.csv` → dbt → churn model → `tableau/data/*.csv` 
 
 **dbt layers:**
 * **Staging:** 7 views that clean and type the raw CSVs.
@@ -104,7 +103,7 @@ saas-churn-analytics-tableau/
 │   ├── data/                # CSVs exported by the pipeline
 │   └── screenshots/
 ├── tests/test_pipeline.py   # 6 pytest checks
-└── docs/                    # ARCHITECTURE, DATA_DICTIONARY, TABLEAU
+└── docs/                    # TABLEAU
 ```
 
 ## Limitations & next steps
@@ -115,7 +114,3 @@ saas-churn-analytics-tableau/
 
 ---
 All data is synthetic. No real company or customer data is used.
-
-**Series:** [2023 · E-commerce analytics (Power BI)](../project1_ecommerce_analytics) → **2024 · SaaS revenue &
-churn (Tableau)** → [2025 · Supply-chain digital twin](../project3_supply_chain_twin) →
-[2026 · Agentic fraud intelligence](../project4_fraud_detection)
